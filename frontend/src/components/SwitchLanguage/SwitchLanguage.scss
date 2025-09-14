@@ -1,0 +1,106 @@
+@import "https://fonts.googleapis.com/css?family=Roboto+Condensed:300";
+$primary-color: #739ce6;
+$primary-color-dark: darken($primary-color, 10%);
+$primary-color-tint: lighten($primary-color, 20%);
+$secondary-color: #e65a62;
+$secondary-color-dark: darken($secondary-color, 10%);
+$secondary-color-tint: lighten($secondary-color, 20%);
+$primary-font: "Roboto Condensed", sans-serif;
+$black: #394a5a;
+
+.div__switch {
+  padding: 5px;
+  width: 160px;
+  box-shadow: 1px 1px 0 rgba($black, 0.2);
+  background-color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-content: center;
+}
+
+$bar-height: 10px;
+$bar-thumb-size: 20px;
+
+.input-switch {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  label{
+    display:flex;
+    flex-direction: row;
+
+  }
+
+  span{
+    margin: 0 2px;
+  }
+
+  .input {
+    position: absolute;
+    visibility: hidden;
+
+    + .switch {
+      position: relative;
+      height: $bar-height;
+      width: 45px;
+      margin-right: 10px;
+      margin-left: 10px;
+      border-radius: 10px;
+      background-color: lighten($primary-color-tint, 6%);
+      vertical-align: middle;
+      display: inline-block;
+      cursor: pointer;
+      transition: 0.3s 0.05s;
+
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        transition: 0.35s;
+      }
+      &::before {
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 20%;
+        border-radius: 10px;
+        background-color: $primary-color;
+      }
+      &::after {
+        left: 5px;
+        top: 50%;
+        height: $bar-thumb-size;
+        width: $bar-thumb-size;
+        border-radius: 50%;
+        border: none;
+        background-color: $primary-color-tint;
+        transform: translateY(-50%);
+        opacity: 1;
+      }
+
+      &:hover {
+        &::after {
+          transform: translateY(-50%) scale(1.1);
+        }
+      }
+    }
+
+    &:checked {
+      + .switch {
+        background-color: lighten($secondary-color-tint, 10%);
+
+        &::before {
+          width: calc(100% - 5px);
+          background-color: $secondary-color;
+        }
+        &::after {
+          left: calc(100% - (#{$bar-thumb-size} + 5px));
+          background-color: $secondary-color-tint;
+        }
+      }
+    }
+  }
+}

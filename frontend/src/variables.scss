@@ -1,0 +1,36 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+
+$breakpoint-xxs: 370px;
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-desktop-large: 1440px;
+$breakpoint-desktop-extralarge: 1768px;
+
+$color_background1_1: #0c111c; // 1 - Usage: Backgrounds | Pairs with: Steps 11, 12 text
+$color_background1_2: #111725; // 2 - Usage: Backgrounds | Pairs with: Steps 11, 12 text
+$color_interactive1_1: #172448; // 3 - Usage: Interactive components | Pairs with: Steps 11 labels, Step 12 text
+$color_interactive1_2: #1d2e61; // 4 - Usage: Interactive components | Pairs with: Steps 11, 12 labels
+$color_interactive1_3: #243974; // 5 -Usage: Interactive components | Pairs with: Step 12 labels
+$color_borders1_1: #2d4484; // 6 - Usage Borders and separators | Pairs with: Steps 1–5 backgrounds
+$color_borders1_2: #375098; // 7 - Usage: Borders and separators | Pairs with: Steps 1–5 backgrounds
+$color_borders1_3: #405eb2; // 8 - Usage: Borders, focus rings | Pairs with: Steps 1–5 backgrounds
+$color_solid1_1: #3d63dd; // 9 - Usage: Solid backgrounds, buttons | Pairs with: White text
+$color_solid1_2: #3f5cb0; // 10 - Usage: Solid backgrounds, buttons | Pairs with: White text
+$color_accessible1_1: #93b4ff; // 11 - Usage: Secondary text, links | Pairs with: Background colors
+$color_accessible1_2: #d5e2ff; // 12 - Usage: High-contrast text | Pairs with: Background colors
+
+$color_background2_1: #111113; // 1 - Usage: Backgrounds | Pairs with: Steps 11, 12 text
+$color_background2_2: #19191b; // 2 - Usage: Backgrounds | Pairs with: Steps 11, 12 text
+$color_interactive2_1: #222325; // 3 - Usage: Interactive components | Pairs with: Steps 11 labels, Step 12 text
+$color_interactive2_2: #292a2e; // 4 - Usage: Interactive components | Pairs with: Steps 11, 12 labels
+$color_interactive2_3: #303136; // 5 -Usage: Interactive components | Pairs with: Step 12 labels
+$color_borders2_1: #393a40; // 6 - Usage Borders and separators | Pairs with: Steps 1–5 backgrounds
+$color_borders2_2: #46484f; // 7 - Usage: Borders and separators | Pairs with: Steps 1–5 backgrounds
+$color_borders2_3: #5f606a; // 8 - Usage: Borders, focus rings | Pairs with: Steps 1–5 backgrounds
+$color_solid2_1: #6c6e79; // 9 - Usage: Solid backgrounds, buttons | Pairs with: White text
+$color_solid2_2: #797b86; // 10 - Usage: Solid backgrounds, buttons | Pairs with: White text
+$color_accessible2_1: #b2b3bd; // 11 - Usage: Secondary text, links | Pairs with: Background colors
+$color_accessible2_2: #eeeef0; // 12 - Usage: High-contrast text | Pairs with: Background colors

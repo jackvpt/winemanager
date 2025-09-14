@@ -1,0 +1,115 @@
+@use "../../variables.scss";
+
+header{
+  display: flex;
+  flex-direction: column;
+}
+.div__header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+
+  background-color: variables.$color_accessible2_2;
+  position: relative;
+
+  @media (max-width: variables.$breakpoint-tablet) {
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    flex-direction: column;
+  }
+
+   .header__icons {
+    font-size: 16px;
+    @media (max-width: variables.$breakpoint-desktop) {
+      font-size: 14px;
+    }
+    @media (max-width: variables.$breakpoint-tablet) {
+      font-size: 12px;
+    }
+  }
+
+
+
+  h1 {
+    color: variables.$color_interactive1_3;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    text-transform: uppercase;
+
+    @media (min-width: variables.$breakpoint-desktop-large) {
+      font-size: 36px;
+    }
+
+    @media (max-width: variables.$breakpoint-desktop-large) {
+      font-size: 24px;
+    }
+
+    @media (max-width: variables.$breakpoint-tablet) {
+      font-size: 18px;
+      position: static;
+      left: 0;
+      transform: none;
+      order:-1;
+    }
+  }
+
+  .div__account {
+    margin-left: auto;
+
+    @media (max-width: variables.$breakpoint-tablet) {
+      margin:0;
+    }
+
+    &-user {
+      padding: 10px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+
+      @media (max-width: variables.$breakpoint-tablet) {
+        justify-content: center;
+      }
+
+      span {
+        font-size: 14px;
+        @media (max-width: variables.$breakpoint-desktop) {
+          font-size: 12px;
+        }
+      }
+    }
+
+    &-connection {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background-color: variables.$color_solid1_1;
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 14px;
+
+      font-weight: 700;
+      text-decoration: none;
+
+      @media (max-width: variables.$breakpoint-desktop) {
+        font-size: 12px;
+      }
+
+      &:hover {
+        background-color: variables.$color_interactive1_1;
+        color: variables.$color_accessible1_1;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+.div__switchLanguage{
+align-self: flex-start;
+}

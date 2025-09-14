@@ -1,0 +1,100 @@
+@use "../../variables.scss";
+
+article {
+  background-color: variables.$color_accessible2_2;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0 5px;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+
+  @media (max-width: variables.$breakpoint-tablet) {
+    flex-direction: column;
+    border-bottom: 3px solid #ddd;
+
+  }
+
+  div {
+    text-align: center;
+    align-content: center;
+    padding: 5px;
+  }
+}
+
+.div__appellation {
+  font-weight:700;
+  @media (min-width: variables.$breakpoint-tablet) {
+    width: 15%;
+  }
+}
+
+.div__name {
+  @media (min-width: variables.$breakpoint-tablet) {
+    width: 20%;
+  }
+}
+
+.div__year {
+  @media (min-width: variables.$breakpoint-tablet) {
+    width: 5%;
+  }
+}
+
+.div__quantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @media (min-width: variables.$breakpoint-tablet) {
+    width: 5%;
+  }
+  @media (max-width: variables.$breakpoint-tablet) {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  &-add {
+    color: green;
+
+    &:hover {
+      cursor: pointer;
+      color: variables.$color_interactive1_3;
+    }
+  }
+
+  &-remove {
+    color: orange;
+
+    &-inactive {
+      visibility: hidden;
+    }
+    &:hover {
+      cursor: pointer;
+      color: variables.$color_interactive1_3;
+    }
+  }
+}
+
+.div__meal {
+  @media (min-width: variables.$breakpoint-tablet) {
+    width: 25%;
+  }
+}
+
+.div__update-delete {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.div__update > * {
+  :hover {
+    cursor: pointer;
+  }
+}
+
+.div__delete > * {
+  :hover {
+    cursor: pointer;
+  }
+}

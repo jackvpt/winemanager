@@ -1,0 +1,25 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+.div__category {
+  background: linear-gradient(to right, #3f5cb0, #93b4ff);
+  height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.category-pill {
+  width: 28px;
+  height: 28px;
+  margin: 0 5px 0 10px;
+  border-radius: 14px;
+  text-align: center;
+  align-content: center;
+}
+
+h2 {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}/*# sourceMappingURL=Category.css.map */

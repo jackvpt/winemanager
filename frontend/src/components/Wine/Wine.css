@@ -1,0 +1,98 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+article {
+  background-color: #eeeef0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 0 5px;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+}
+@media (max-width: 768px) {
+  article {
+    flex-direction: column;
+    border-bottom: 3px solid #ddd;
+  }
+}
+article div {
+  text-align: center;
+  align-content: center;
+  padding: 5px;
+}
+
+.div__appellation {
+  font-weight: 700;
+}
+@media (min-width: 768px) {
+  .div__appellation {
+    width: 15%;
+  }
+}
+
+@media (min-width: 768px) {
+  .div__name {
+    width: 20%;
+  }
+}
+
+@media (min-width: 768px) {
+  .div__year {
+    width: 5%;
+  }
+}
+
+.div__quantity {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (min-width: 768px) {
+  .div__quantity {
+    width: 5%;
+  }
+}
+@media (max-width: 768px) {
+  .div__quantity {
+    justify-content: center;
+    gap: 10px;
+  }
+}
+.div__quantity-add {
+  color: green;
+}
+.div__quantity-add:hover {
+  cursor: pointer;
+  color: #243974;
+}
+.div__quantity-remove {
+  color: orange;
+}
+.div__quantity-remove-inactive {
+  visibility: hidden;
+}
+.div__quantity-remove:hover {
+  cursor: pointer;
+  color: #243974;
+}
+
+@media (min-width: 768px) {
+  .div__meal {
+    width: 25%;
+  }
+}
+
+.div__update-delete {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.div__update > * :hover {
+  cursor: pointer;
+}
+
+.div__delete > * :hover {
+  cursor: pointer;
+}/*# sourceMappingURL=Wine.css.map */

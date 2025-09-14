@@ -1,0 +1,159 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+.div__add {
+  z-index: 99;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  padding: 5px 0;
+}
+
+.btn__add {
+  width: 120px;
+  height: 30px;
+  margin-left: auto;
+  margin-bottom: 10px;
+  background-color: lightgreen;
+  color: black;
+  text-align: center;
+  align-content: center;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 14px;
+}
+.btn__add:hover {
+  background-color: blue;
+  color: white;
+  cursor: pointer;
+}
+
+.active {
+  background-color: gray;
+  color: white;
+  border-radius: 5px 5px 0 0;
+  margin-bottom: 0;
+}
+.active:hover {
+  background-color: black;
+  color: lightgray;
+}
+
+.inactive {
+  background-color: lightgreen;
+  color: black;
+}
+.inactive:hover {
+  background-color: green;
+  color: white;
+}
+
+.div__form {
+  border-radius: 5px 0 5px 5px;
+  border: 1px solid grey;
+  margin-bottom: 10px;
+  padding: 15px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: baseline;
+  gap: 50px;
+  row-gap: 10px;
+  flex-wrap: wrap;
+}
+@media (max-width: 480px) {
+  .div__form {
+    flex-direction: column;
+  }
+}
+.div__form label {
+  font-size: 12px;
+  font-weight: bold;
+}
+.div__form select,
+.div__form input {
+  margin: 0 10px;
+  padding: 0 5px;
+  height: 24px;
+}
+@media (max-width: 480px) {
+  .div__form select,
+  .div__form input {
+    margin: 0;
+  }
+}
+.div__form-year-quantity {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.div__form-category, .div__form-appellation, .div__form-name, .div__form-meal {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+}
+@media (max-width: 480px) {
+  .div__form-category, .div__form-appellation, .div__form-name, .div__form-meal {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+.div__form .ipt__category {
+  min-width: 150px;
+}
+@media (max-width: 768px) {
+  .div__form .ipt__category {
+    width: 100%;
+    min-width: 0;
+  }
+}
+.div__form .ipt__appellation,
+.div__form .ipt__name,
+.div__form .ipt__meal {
+  min-width: 300px;
+}
+@media (max-width: 768px) {
+  .div__form .ipt__appellation,
+  .div__form .ipt__name,
+  .div__form .ipt__meal {
+    width: 100%;
+    min-width: 0;
+  }
+}
+.div__form .ipt__year,
+.div__form .ipt__quantity {
+  text-align: center;
+  margin-left: 10px;
+}
+.div__form button {
+  background-color: lightgreen;
+  color: black;
+  font-weight: bold;
+  width: 100px;
+  height: 28px;
+  border-radius: 5px;
+  border: none;
+}
+.div__form button:hover {
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+.div__form .div__addSuccess {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 28px;
+  align-content: center;
+  padding: 0 10px;
+  border-radius: 5px;
+  color: green;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.div__form .div__addSuccess-icon {
+  margin-right: 10px;
+}
+.div__form .visible {
+  opacity: 1;
+}/*# sourceMappingURL=Add.css.map */

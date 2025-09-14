@@ -1,0 +1,39 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+* {
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 1440px) {
+  body {
+    padding: 0 20px;
+  }
+}
+@media (max-width: 1024px) {
+  body {
+    padding: 0 10px;
+  }
+}
+@media (max-width: 768px) {
+  body {
+    padding: 0;
+  }
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  height: 100vh;
+}/*# sourceMappingURL=main.css.map */

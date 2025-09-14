@@ -1,0 +1,27 @@
+{
+  "translation": {
+    "headerTitle": "Gestionnaire de cave",
+
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "login_invite":"Veuillez vous connecter pour accéder au contenu",
+
+    "_COMMENT01": "ADD component",
+    "add_add": "Ajouter",
+    "add_close": "Fermer",
+    "add_update":"Modifier",
+    "add_category":"Catégorie",
+    "add_appellation":"Appellation",
+    "add_name":"Nom",
+    "add_year":"Année",
+    "add_quantity":"Quantité",
+    "add_meal":"Repas",
+
+    "_COMMENT02": "LOGIN page",
+    "login_login_to_account":"Connexion au compte",
+    "login_password":"Mot de passe",
+    "login_loginButton":"Se connecter",
+    "login_passwordEmail_error":"Erreur email / mot de passe"
+
+  }
+}

@@ -1,0 +1,119 @@
+/* =========================================== */
+/* VARIABLES */
+/* =========================================== */
+header {
+  display: flex;
+  flex-direction: column;
+}
+
+.div__header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #eeeef0;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .div__header {
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    flex-direction: column;
+  }
+}
+.div__header .header__icons {
+  font-size: 16px;
+}
+@media (max-width: 1024px) {
+  .div__header .header__icons {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .div__header .header__icons {
+    font-size: 12px;
+  }
+}
+.div__header h1 {
+  color: #243974;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  text-transform: uppercase;
+}
+@media (min-width: 1440px) {
+  .div__header h1 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 1440px) {
+  .div__header h1 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 768px) {
+  .div__header h1 {
+    font-size: 18px;
+    position: static;
+    left: 0;
+    transform: none;
+    order: -1;
+  }
+}
+.div__header .div__account {
+  margin-left: auto;
+}
+@media (max-width: 768px) {
+  .div__header .div__account {
+    margin: 0;
+  }
+}
+.div__header .div__account-user {
+  padding: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+@media (max-width: 768px) {
+  .div__header .div__account-user {
+    justify-content: center;
+  }
+}
+.div__header .div__account-user span {
+  font-size: 14px;
+}
+@media (max-width: 1024px) {
+  .div__header .div__account-user span {
+    font-size: 12px;
+  }
+}
+.div__header .div__account-connection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background-color: #3d63dd;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+@media (max-width: 1024px) {
+  .div__header .div__account-connection {
+    font-size: 12px;
+  }
+}
+.div__header .div__account-connection:hover {
+  background-color: #172448;
+  color: #93b4ff;
+  cursor: pointer;
+}
+
+.div__switchLanguage {
+  align-self: flex-start;
+}/*# sourceMappingURL=Header.css.map */

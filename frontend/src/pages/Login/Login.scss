@@ -1,0 +1,92 @@
+@use "../../variables.scss";
+
+.section__login {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.form {
+  background-color: variables.$color_accessible2_2;
+  display: block;
+  padding: 20px;
+  max-width: 350px;
+  border-radius: 5px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.form-title {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.input-container {
+  position: relative;
+}
+
+.input-container input,
+.form button {
+  outline: none;
+  border: 1px solid #e5e7eb;
+  margin: 8px 0;
+}
+
+.input-container input {
+  background-color: #fff;
+  padding: 10px;
+  font-size: 14px;
+  width: 300px;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.submit {
+  padding: 10px 20px;
+  background-color: variables.$color_solid1_1;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  width: 100%;
+  border-radius: 5px;
+
+  &:hover {
+    background-color: variables.$color_interactive1_1;
+    color: variables.$color_accessible1_1;
+    cursor: pointer;
+  }
+}
+
+.div__loginDenied {
+  background: rgb(255, 143, 68);
+  color: white;
+  text-align: center;
+  padding: 10px 5px;
+  border-radius: 5px;
+  font-weight: 700;
+
+  animation: shake-rotation 0.5s ease-in-out;
+}
+
+@keyframes shake-rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-1deg);
+  }
+  50% {
+    transform: rotate(1deg);
+  }
+  75% {
+    transform: rotate(-1deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}

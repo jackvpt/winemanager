@@ -1,0 +1,26 @@
+{
+  "translation": {
+    "headerTitle": "Wine Manager",
+
+    "login": "Log In",
+    "logout": "Log Out",
+    "login_invite":"Please log in to access the content",
+
+    "_COMMENT": "ADD component",
+    "add_add": "Add",
+    "add_close": "Close",
+    "add_update":"Update",
+    "add_category":"Category",
+    "add_appellation":"Appellation",
+    "add_name":"Name",
+    "add_year":"Year",
+    "add_quantity":"Quantity",
+    "add_meal":"Meal",
+    
+    "_COMMENT02": "LOGIN page",
+    "login_login_to_account":"Account login",
+    "login_password":"Password",
+    "login_loginButton":"Log In",
+    "login_passwordEmail_error":"Email / password error"
+  }
+}
